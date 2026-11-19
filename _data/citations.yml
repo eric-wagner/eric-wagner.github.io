@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-17'
+  last_updated: '2026-11-19'
 papers:
   9lYfEr4AAAAJ:1sJd4Hv_s6UC:
     citations: 36
@@ -18,7 +18,7 @@ papers:
     title: Enabling Limited Identity Recovery in Anonymity Networks
     year: '2020'
   9lYfEr4AAAAJ:738O_yMBCRsC:
-    citations: 9
+    citations: 10
     title: One IDS is not Enough! Exploring Ensemble Learning for Industrial Intrusion Detection
     year: '2023'
   9lYfEr4AAAAJ:8AbLer7MMksC:
@@ -62,7 +62,7 @@ papers:
     title: 'Poster: Ensemble Learning for Industrial Intrusion Detection'
     year: '2022'
   9lYfEr4AAAAJ:P5F9QuxV20EC:
-    citations: 43
+    citations: 44
     title: Can industrial intrusion detection be SIMPLE?
     year: '2022'
   9lYfEr4AAAAJ:PR6Y55bgFSsC:
