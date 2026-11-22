@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-19'
+  last_updated: '2026-11-22'
 papers:
   9lYfEr4AAAAJ:1sJd4Hv_s6UC:
     citations: 36
@@ -50,7 +50,7 @@ papers:
     title: 'PowerRange: An immersive cyber range for power grid operators'
     year: '2026'
   9lYfEr4AAAAJ:Mojj43d5GZwC:
-    citations: 26
+    citations: 27
     title: 'GeCos Replacing Experts: Generalizable and Comprehensible Industrial Intrusion Detection'
     year: '2025'
   9lYfEr4AAAAJ:N5tVd3kTz84C:
@@ -90,7 +90,7 @@ papers:
     title: Efficient Message Authentication in the Industrial Internet of Things
     year: '2026'
   9lYfEr4AAAAJ:_xSYboBqXhAC:
-    citations: 52
+    citations: 53
     title: A false sense of security? Revisiting the state of machine learning-based industrial intrusion detection
     year: '2022'
   9lYfEr4AAAAJ:b0M2c_1WBrUC:
