@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-22'
+  last_updated: '2026-11-24'
 papers:
   9lYfEr4AAAAJ:1sJd4Hv_s6UC:
     citations: 36
@@ -46,7 +46,7 @@ papers:
     title: MAC Aggregation over Lossy Channels in DTLS 1.3
     year: '2025'
   9lYfEr4AAAAJ:LjlpjdlvIbIC:
-    citations: 6
+    citations: 8
     title: 'PowerRange: An immersive cyber range for power grid operators'
     year: '2026'
   9lYfEr4AAAAJ:Mojj43d5GZwC:
@@ -62,7 +62,7 @@ papers:
     title: 'Poster: Ensemble Learning for Industrial Intrusion Detection'
     year: '2022'
   9lYfEr4AAAAJ:P5F9QuxV20EC:
-    citations: 44
+    citations: 45
     title: Can industrial intrusion detection be SIMPLE?
     year: '2022'
   9lYfEr4AAAAJ:PR6Y55bgFSsC:
@@ -90,7 +90,7 @@ papers:
     title: Efficient Message Authentication in the Industrial Internet of Things
     year: '2026'
   9lYfEr4AAAAJ:_xSYboBqXhAC:
-    citations: 53
+    citations: 54
     title: A false sense of security? Revisiting the state of machine learning-based industrial intrusion detection
     year: '2022'
   9lYfEr4AAAAJ:b0M2c_1WBrUC:
