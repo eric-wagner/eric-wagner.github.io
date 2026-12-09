@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-09'
 papers:
   9lYfEr4AAAAJ:1sJd4Hv_s6UC:
     citations: 36
@@ -106,7 +106,7 @@ papers:
     title: 'Murphy Also Loves Fish: Lessons Learned from Practical Underwater Communication Trials'
     year: '2026'
   9lYfEr4AAAAJ:hMod-77fHWUC:
-    citations: 42
+    citations: 43
     title: Dispute resolution for smart contract-based two-party protocols
     year: '2019'
   9lYfEr4AAAAJ:hkOj_22Ku90C:
@@ -118,7 +118,7 @@ papers:
     title: Towards Improving Accountability in Sensitive-Disclosure Scenarios
     year: '2024'
   9lYfEr4AAAAJ:p2g8aNsByqUC:
-    citations: 84
+    citations: 85
     title: An Interdisciplinary Survey on Information Flows in Supply Chains
     year: '2024'
   9lYfEr4AAAAJ:pyW8ca7W8N0C:
@@ -146,7 +146,7 @@ papers:
     title: 'Seldom: An anonymity network with selective deanonymization'
     year: '2026'
   9lYfEr4AAAAJ:yD5IFk8b50cC:
-    citations: 74
+    citations: 76
     title: 'IPAL: breaking up silos of protocol-dependent and domain-specific industrial intrusion detection systems'
     year: '2022'
   9lYfEr4AAAAJ:zA6iFVUQeVQC:
